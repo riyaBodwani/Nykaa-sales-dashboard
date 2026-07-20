@@ -2,7 +2,7 @@ Power BI Sales Dashboard
 
 ## Project Overview
 
-This project is an interactive Sales Dashboard developed using Power BI with MySQL as the data source. It provides meaningful insights into sales performance, profitability, customer behavior, and product categories through dynamic visualizations and KPIs
+This project is an interactive Sales Dashboard developed using Power BI with MySQL as the data source. It provides actionable insights into sales performance, profitability, customer behavior, and product categories through interactive visualizations and key performance indicators (KPIs).
 
 ## Features
 - Interactive Sales Dashboard
