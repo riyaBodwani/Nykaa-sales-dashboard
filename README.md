@@ -1,31 +1,31 @@
-## Power BI Sales Dashboard
+Power BI Sales Dashboard
 
 ## Project Overview
 
 This project is an interactive Sales Dashboard developed using Power BI with MySQL as the data source. It provides meaningful insights into sales performance, profitability, customer behavior, and product categories through dynamic visualizations and KPIs
 
 ## Features
--Interactive Sales Dashboard
--Sales & Profit Analysis
--Customer Insights
--Product & Category Performance
--Dynamic Filters and Slicers
--KPI Cards
--Multiple Interactive Charts
+- Interactive Sales Dashboard
+- Sales & Profit Analysis
+- Customer Insights
+- Product & Category Performance
+- Dynamic Filters and Slicers
+- KPI Cards
+- Multiple Interactive Charts
 
 ## Technologies Used
--Power BI
--MySQL
--Data Visualization
--Business Intelligence
+- Power BI
+- MySQL
+- Data Visualization
+- Business Intelligence
 
 ## Dashboard Insights
 The dashboard enables users to:
--Analyze overall sales and profit trends
--Identify top-performing products and categories
--Monitor customer purchasing patterns
--Compare sales across different dimensions
--Make data-driven business decisions
+- Analyze overall sales and profit trends
+- Identify top-performing products and categories
+- Monitor customer purchasing patterns
+- Compare sales across different dimensions
+- Make data-driven business decisions
 
 
 ## Dashboard Preview
@@ -33,11 +33,11 @@ The dashboard enables users to:
 
 
  ## Learning Outcomes
--Connected MySQL database with Power BI
--Performed data extraction using SQL
--Built interactive dashboards and reports
--Applied data visualization best practices
--Enhanced business intelligence and analytical skills
+- Connected MySQL database with Power BI
+- Performed data extraction using SQL
+- Built interactive dashboards and reports
+- Applied data visualization best practices
+- Enhanced business intelligence and analytical skills
 
 ## Author
 
