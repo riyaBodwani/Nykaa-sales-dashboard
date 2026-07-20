@@ -41,5 +41,5 @@ The dashboard enables users to:
 
 ## Author
 
-Riya Bodwani
+**Riya Bodwani**
 
